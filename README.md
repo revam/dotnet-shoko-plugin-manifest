@@ -1,27 +1,27 @@
 # Shoko Plugin Manifest
 
-Aggregate manifest for all Shoko plugins by revam.
+Aggregate manifest for some of my Shoko plugins available on GitHub.
 
 ## Usage
 
-Add this manifest URL to your Shoko server under **Settings → Plugins → Repositories**:
+Add the following to your Shoko Server under **Settings → Plugin Management → Repositories**:
 
-```
-https://raw.githubusercontent.com/revam/dotnet-shoko-plugin-manifest/metadata/manifest.json
-```
+> Name: `revam's GitHub Plugin Repository`
+>
+> URL: `https://raw.githubusercontent.com/revam/dotnet-shoko-plugin-manifest/metadata/manifest.json`
 
 This will automatically include all available plugins:
 
 | Plugin | Description |
 |--------|-------------|
 | [AnimeSchedule.net](https://github.com/revam/dotnet-shoko-plugin-animeschedule) | Airing schedules, delays and streaming links from AnimeSchedule.net |
-| [Fanart.tv Artwork](https://github.com/revam/dotnet-shoko-plugin-fanart) | Series and movie artwork from Fanart.tv for TMDb and TheTVDB entries |
+| [Fanart.tv](https://github.com/revam/dotnet-shoko-plugin-fanart) | Series and movie artwork from Fanart.tv for TMDb and TheTVDB entries |
 | [Release Importer/Exporter](https://github.com/revam/dotnet-shoko-plugin-release-exporter) | Import/export releases from filesystem |
 | [Release Retry](https://github.com/revam/dotnet-shoko-plugin-release-retry) | Re-attempt release searches after failure |
 | [Relocation+](https://github.com/revam/dotnet-shoko-plugin-relocation-plus) | Relocate video extra files near video files |
 | [Syoboi Calendar](https://github.com/revam/dotnet-shoko-plugin-syoboi) | Japanese TV and streaming broadcast schedules from cal.syoboi.jp |
 | [TvDB](https://github.com/revam/dotnet-shoko-plugin-tvdb) | Series metadata, images, cast and alternate orderings from TheTVDB |
-| [TVmaze Airing Schedule](https://github.com/revam/dotnet-shoko-plugin-tvmaze) | Airing schedules from TVmaze for TMDB-linked shows |
+| [TVmaze](https://github.com/revam/dotnet-shoko-plugin-tvmaze) | Airing schedules from TVmaze for TMDB-linked shows |
 
 ## How the feed is built
 
